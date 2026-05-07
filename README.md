@@ -24,7 +24,7 @@ This project uses [uv](https://github.com/astral-sh/uv) for fast, reliable depen
 ### Setup
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/streamlit-demo.git
+   git clone https://github.com/mursu-ai/streamlit-demo.git
    cd streamlit-demo
    ```
 
